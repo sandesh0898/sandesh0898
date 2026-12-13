@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Orin Bhandari</h1>
+<h1 align="center">Hi 👋, I'm sandesh Bhandari</h1>
 <h3 align="center">AI & Machine Learning Enthusiast | Python Developer</h3>
 
 <p align="center">
